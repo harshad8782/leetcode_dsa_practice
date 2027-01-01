@@ -6,11 +6,11 @@ public class Solution extends VersionControl {
             int mid = left + (right - left) / 2;
 
             if (isBadVersion(mid)) {
-                right = mid;      // mid could be the first bad, keep it
+                right = mid; // mid could be the first bad, keep it
             } else {
-                left = mid + 1;   // first bad is after mid
+                left = mid + 1; // first bad is after mid
             }
         }
-        return left;              // left == right == first bad version
+        return left; // left == right == first bad version
     }
 }
